@@ -7,8 +7,8 @@ http
   .listen(process.env.PORT || 3000)
 
 const config = {
-  host: 'YOUR_SERVER_IP',   // server IP boshan
-  port: 25565,              // server port boshan
+  host: 'brotherssmp01.mcsh.gg',   // server IP boshan
+  port: 11587,              // server port boshan
   username: 'AfkBot',
   auth: 'offline',          // online-mode=true hole 'microsoft'
   version: '26.1',          // ViaBackwards diye 26.3 server e dhukbe
